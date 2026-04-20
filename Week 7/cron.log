@@ -1,0 +1,97 @@
+✅ Connected to MongoDB Atlas successfully!
+📄 Halaman 1
+✅ Sepakbola (1/10)
+✅ Sepakbola (2/10)
+✅ Sepakbola (3/10)
+✅ Sepakbola (4/10)
+✅ Sepakbola (5/10)
+✅ detikBali (6/10)
+✅ FotoINET (7/10)
+✅ Sepakbola (8/10)
+✅ Sepakbola (9/10)
+✅ Sepakbola (10/10)
+📝 Writing 10 documents to MongoDB...
+✅ Successfully wrote 10 documents
+
+✅ Reached maximum documents limit: 10
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 20:31:23,45 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:34:17,84 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:37:37,52 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:39:37,74 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:40:39,05 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:42:31,42 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:45:59,29 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:46:07,77 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Crawler selesai: 19/04/2026 21:48:23,79 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 19, in <module>
+    print('\u2705 Connected to MongoDB Atlas successfully!')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 21, in <module>
+    print(f'\u274c MongoDB connection failed: {e}')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+Crawler selesai: 19/04/2026 21:55:07,62 
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 19, in <module>
+    print('\u2705 Connected to MongoDB Atlas successfully!')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Downloads\Week 7\Week 7\autocrawling.py", line 21, in <module>
+    print(f'\u274c MongoDB connection failed: {e}')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+Crawler selesai: 19/04/2026 22:01:44,83 
